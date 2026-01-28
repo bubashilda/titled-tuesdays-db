@@ -1,0 +1,22 @@
+INSERT INTO chess_base.event (name, city, date_start, date_end, time_control)
+VALUES
+    ('FIDE World Chess Championship 2013', 'Chennai', '2013-11-07', '2013-11-22', '120 minutes for 40 moves + 60 minutes for 20 moves + 15 minutes to finish + 30 seconds per move'),
+    ('Sinquefield Cup 2014', 'Saint Louis', '2014-08-27', '2014-09-07', '120 minutes for 40 moves + 60 minutes to finish + 30 seconds per move'),
+    ('FIDE World Chess Championship 2014', 'Sochi', '2014-11-07', '2014-11-23', '120 minutes for 40 moves + 60 minutes for 20 moves + 15 minutes to finish + 30 seconds per move'),
+    ('Tata Steel Chess Tournament 2015', 'Wijk aan Zee', '2015-01-09', '2015-01-25', '100 minutes for 40 moves + 50 minutes for 20 moves + 15 minutes to finish + 30 seconds per move'),
+    ('FIDE Candidates Tournament 2016', 'Moscow', '2016-03-10', '2016-03-28', '100 minutes for 40 moves + 50 minutes for 20 moves + 15 minutes to finish + 30 seconds per move'),
+    ('FIDE World Chess Championship 2016', 'New York', '2016-11-11', '2016-11-30', '100 minutes for 40 moves + 50 minutes for 20 moves + 15 minutes to finish + 30 seconds per move'),
+    ('London Chess Classic 2017', 'London', '2017-12-01', '2017-12-11', '100 minutes for 40 moves + 50 minutes for 20 moves + 15 minutes to finish + 30 seconds per move'),
+    ('Tata Steel Chess Tournament 2018', 'Wijk aan Zee', '2018-01-12', '2018-01-28', '100 minutes for 40 moves + 50 minutes for 20 moves + 15 minutes to finish + 30 seconds per move'),
+    ('FIDE World Chess Championship 2018', 'London', '2018-11-09', '2018-11-28', '100 minutes for 40 moves + 50 minutes for 20 moves + 15 minutes to finish + 30 seconds per move'),
+    ('Sinquefield Cup 2019', 'Saint Louis', '2019-08-17', '2019-08-28', '130 minutes for 40 moves + 30 minutes to finish + 30 seconds per move'),
+    ('FIDE Chess World Cup 2019', 'Khanty-Mansiysk', '2019-09-09', '2019-10-04', '90 minutes for 40 moves + 30 minutes to finish + 30 seconds per move'),
+    ('Tata Steel Chess Tournament 2020', 'Wijk aan Zee', '2020-01-10', '2020-01-26', '100 minutes for 40 moves + 50 minutes for 20 moves + 15 minutes to finish + 30 seconds per move'),
+    ('FIDE Candidates Tournament 2020-2021', 'Yekaterinburg', '2020-03-17', '2021-04-27', '100 minutes for 40 moves + 50 minutes for 20 moves + 15 minutes to finish + 30 seconds per move'),
+    ('FIDE World Chess Championship 2021', 'Dubai', '2021-11-24', '2021-12-10', '120 minutes for 40 moves + 60 minutes for 20 moves + 15 minutes to finish + 30 seconds per move'),
+    ('Norway Chess 2022', 'Stavanger', '2022-05-31', '2022-06-10', '120 minutes for 40 moves + 60 minutes to finish + 10 seconds per move after move 40'),
+    ('FIDE Chess Olympiad 2022', 'Chennai', '2022-07-28', '2022-08-09', '90 minutes for 40 moves + 30 minutes to finish + 30 seconds per move'),
+    ('Sinquefield Cup 2022', 'Saint Louis', '2022-09-02', '2022-09-12', '120 minutes for 40 moves + 30 minutes to finish + 30 seconds per move'),
+    ('FIDE World Rapid Championship 2022', 'Almaty', '2022-12-26', '2022-12-28', '15 minutes + 10 seconds per move'),
+    ('Tata Steel Chess Tournament 2023', 'Wijk aan Zee', '2023-01-13', '2023-01-29', '100 minutes for 40 moves + 50 minutes for 20 moves + 15 minutes to finish + 30 seconds per move'),
+    ('FIDE World Chess Championship 2023', 'Astana', '2023-04-07', '2023-04-30', '120 minutes for 40 moves + 60 minutes for 20 moves + 15 minutes to finish + 30 seconds per move');
